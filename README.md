@@ -1,1 +1,1 @@
-live link : https://shafin-10.github.io/edge-mid-term/
+ Live Demo : https://shafin-10.github.io/edge-mid-term/
