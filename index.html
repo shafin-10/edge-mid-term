@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skill-container">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+
+    </section>
+
+    <div id="about">
+        <div id="banner-container" class="container">
+            <div id="banner-text">
+                <h1>Shafin Shahriar</h1>
+                <h4>Front end web developer</h4>
+                <p>I am a passionate Front-End web developer with experience in designing and developing dynamic
+                    websites and
+                    applications.</p>
+                <div class="banner-btn">
+                    <button class="btn">Contact me</button>
+                </div>
+            </div>
+            <div id="banner-image">
+                <img src="images/developer-images.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- skill section -->
+    <div id="skill-container" class="container">
+        <div class="title">
+            <h4>skills</h4>
+            <h1>Skills That Power My Code</h1>
+        </div>
+        <div class="card-box">
+            <div class="card">
+                <img src="images/html.png" alt="">
+                <h3>HTML5</h3>
+                <p>Crafting semantic, accessible, and SEO-friendly structures for modern web pages.</p>
+                <a href="">Explore works</a>
+            </div>
+
+            <div class="card">
+                <img src="images/css.png" alt="">
+                <h3>CSS 3</h3>
+                <p>Designing responsive layouts, smooth animations, and visually appealing user interfaces.</p>
+                <a href="">Explore works</a>
+            </div>
+
+            <div class="card">
+                <img src="images/js.png" alt="">
+                <h3>JavaScript(ES6)</h3>
+                <p>Building dynamic, interactive web experiences using modern ES6+ syntax and logic.</p>
+                <a href="">Explore works</a>
+            </div>
+        </div>
+
+        <div class="card-box">
+            <div class="card">
+                <img src="images/react.png" alt="">
+                <h3>React(19+)</h3>
+                <p>Creating fast, scalable, and highly interactive single-page applications using modern hooks.</p>
+                <a href="">Explore works</a>
+            </div>
+
+            <div class="card">
+                <img src="images/next.png" alt="">
+                <h3>NextJs(15+)</h3>
+                <p>Developing highly optimized, server-rendered, and full-stack React web applications.</p>
+                <a href="">Explore works</a>
+            </div>
+
+            <div class="card">
+                <img src="images/mui.png" alt="">
+                <h3>Material UI</h3>
+                <p>Utilizing customizable, production-ready components for rapid and elegant UI development.</p>
+                <a href="">Explore works</a>
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+
+    <section id="projects">
+        <div class="counter-card">
+            <h3>Visitor Counter / Live Counter</h3>
+            <p id="live-counter">0</p>
+        </div>
+    </section>
+    <section id="contact">
+        <h2 style="text-align: center;">Contact Me</h2>
+        <form id="contactForm" style="max-width: 400px; margin: 0 auto; padding: 20px;">
+
+            <label>Name:</label><br>
+            <input type="text" id="name" style="width: 100%; margin-bottom: 10px;"><br>
+
+            <label>Email:</label><br>
+            <input type="text" id="email" style="width: 100%; margin-bottom: 10px;"><br>
+
+            <label>Age:</label><br>
+            <input type="text" id="age" style="width: 100%; margin-bottom: 10px;"><br>
+
+            <label>Message:</label><br>
+            <textarea id="message" rows="5" style="width: 100%;"></textarea>
+            <p id="charCount">0/1000 characters</p> <br>
+
+            <button type="submit" style="padding: 10px 20px;">Submit</button>
+        </form>
+
+        <div id="errorMessages" style="color: red; text-align: center; margin-top: 10px;"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio</p>
+    </footer>
+    <script src="srcipt.js"></script>
+
+</body>
+
+</html>
